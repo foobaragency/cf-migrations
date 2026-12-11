@@ -3452,9 +3452,9 @@ config-chain@^1.1.11:
     proto-list "~1.2.1"
 
 contentful-management@^12.1.0, contentful-management@^12.2.0:
-  version "12.21.0"
-  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.0.tgz#070b2119bf0ca3b87197c9b2ca00a7ac1650d09c"
-  integrity sha512-Aljmk05bY7YDGRY5vYjVHK/KnWQms/hFhZ8mEFmD91yy6Rqteb2pBFLuwWuqC9Jn0qQIuc0S9cGd1VvnCIgSSQ==
+  version "12.21.1"
+  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.1.tgz#d84e661aa87ccf1bda7c7ac1e619922fb73d0408"
+  integrity sha512-iDgKe5JU4DlscgoRub9Y/IG3q4YMungMohOd/jIFDSc1w3tt9+dXFcBaaeRzHtBTlIbvvb09ZVx3X+zjFZ+IMw==
   dependencies:
     "@contentful/rich-text-types" "^17.0.0"
     axios "^1.15.0"
