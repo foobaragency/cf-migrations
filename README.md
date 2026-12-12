@@ -9,7 +9,7 @@ contentful-migration is Contentful's library for describing content model change
 - **Which scripts already ran in this environment?** contentful-migration does not record it. Running a script twice fails or, worse, changes content twice.
 - **How do changes reach production safely?** Running migrations directly on `master` changes the model while editors and the website use it. If a script fails halfway, the environment is half-migrated.
 - **Contentful's environment limit.** Every new environment counts against it, so old ones have to be cleaned up.
-- **What cloning leaves behind.** Contentful does not copy scheduled actions or workflow definitions when it creates an environment from another one.
+- **What cloning leaves behind.** Contentful does not copy workflow definitions when it creates an environment from another one.
 
 `cf-migrations` fills these gaps and does not replace contentful-migration. Every migration file is still a contentful-migration script, written with its `migration` API, and `cf-migrations` runs it with `runMigration()`.
 
