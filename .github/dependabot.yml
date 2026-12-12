@@ -1,7 +1,9 @@
 version: 2
 updates:
   - package-ecosystem: npm
-    directory: "/"
+    directories:
+      - "/"
+      - "/release"
     schedule:
       interval: weekly
       day: friday
@@ -9,4 +11,10 @@ updates:
       timezone: Europe/Berlin
     open-pull-requests-limit: 10
     ignore:
+      # chalk 5+ is ESM-only; the package is still CommonJS
       - dependency-name: "chalk"
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
