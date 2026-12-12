@@ -5,7 +5,7 @@ version = 1
 auto_approve_usernames = ["dependabot"]
 
 [merge]
-automerge_label = ["automerge", "dependencies"]
+automerge_label = ["automerge"]
 method = "rebase"
 delete_branch_on_merge = true
 prioritize_ready_to_merge = true
