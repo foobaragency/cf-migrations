@@ -2,6 +2,7 @@ import { Argv } from "yargs"
 
 import {
   createReleaseEnvironment,
+  DEFAULT_ENVIRONMENT_CREATION_SECONDS_TIMEOUT,
   ReleaseOptions,
 } from "../../createReleaseEnvironment"
 import { executeHandler } from "../executeHandler"
@@ -47,7 +48,7 @@ export const builder = (yargs: Argv<{}>) =>
     .option("environmentCreationSecondsTimeout", {
       alias: ["contentful-environment-creation-seconds-timeout"],
       type: "number",
-      default: 1,
+      default: DEFAULT_ENVIRONMENT_CREATION_SECONDS_TIMEOUT,
       description:
         "Maximum of seconds it should wait for the release environment creation to be ready",
     })

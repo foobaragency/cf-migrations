@@ -17,6 +17,11 @@ import type { MigrationOptions } from "./types"
 import { copyScheduledActionsBetweenReleases } from "./contentful/scheduledActions"
 import { copyWorkflowDefinitionsBetweenEnvironments } from "./contentful/workflows"
 
+/**
+ * Creating an environment copies all content and usually takes minutes, not seconds.
+ */
+export const DEFAULT_ENVIRONMENT_CREATION_SECONDS_TIMEOUT = 300
+
 export type ReleaseOptions = {
   releasePrefix: string
   availableEnvironments: number
@@ -38,7 +43,7 @@ export async function createReleaseEnvironment({
   releasePrefix,
   availableEnvironments,
   ignoreMigrationCheck = false,
-  environmentCreationSecondsTimeout = 1,
+  environmentCreationSecondsTimeout = DEFAULT_ENVIRONMENT_CREATION_SECONDS_TIMEOUT,
   copyScheduledActions,
   copyWorkflows = true,
   rateLimit = 7,

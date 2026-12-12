@@ -100,7 +100,7 @@ export async function checkEnvironmentReadyStatus(
     return true
   }
 
-  if (environmentCreationSecondsTimeout === 0) {
+  if (environmentCreationSecondsTimeout <= 0) {
     throw new Error(
       `Unable to make sure that environment "${options.environmentId}" status is ready`
     )
