@@ -1,3 +1,9 @@
+## [4.1.2](https://github.com/foobaragency/cf-[secure]/compare/v4.1.1...v4.1.2) (2026-12-12)
+
+### Bug Fixes
+
+* **release:** wait up to 300 seconds for the release environment ([05eaba1](https://github.com/foobaragency/cf-[secure]/commit/05eaba1b116bd221eb1dcd1ddd50457e43d69f27))
+
 ## [4.1.1](https://github.com/foobaragency/cf-[secure]/compare/v4.1.0...v4.1.1) (2026-10-01)
 
 ## [4.1.0](https://github.com/foobaragency/cf-[secure]/compare/v4.0.0...v4.1.0) (2026-10-01)
