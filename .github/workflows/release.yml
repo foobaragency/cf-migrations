@@ -2,11 +2,15 @@ name: Release
 
 on:
   workflow_dispatch:
-    branches:
-      - master
   push:
     branches:
       - master
+
+permissions:
+  contents: write # push the changelog commit and tag
+  issues: write # comment on released issues
+  pull-requests: write # comment on released pull requests
+  id-token: write # npm trusted publishing
 
 jobs:
   release:
@@ -14,16 +18,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
         with:
-          fetch-depth: 0 // get the entire history
+          fetch-depth: 0 # semantic-release needs the entire history
           token: ${{ secrets.GH_TOKEN }}
+
       - name: Setup Node.js
-        uses: actions/setup-node@v2
+        uses: actions/setup-node@v6
         with:
-          node-version: 22.22.2
+          node-version: 26
+          cache: yarn
+          cache-dependency-path: |
+            yarn.lock
+            release/yarn.lock
+
       - name: Install dependencies
         run: yarn install --frozen-lockfile
+
+      - name: Install release tooling
+        run: yarn --cwd release install --frozen-lockfile
+
       - name: Semantic Release
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
