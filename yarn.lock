@@ -1985,9 +1985,9 @@ comment-parser@^1.4.1:
   integrity sha512-bZMt5Mw4GgsMmnOZ5mHsHzyexC5JgzDbyMk5P0/RMqVPbK9sL+qOQyTGO95xCWQ8VhUzCbTdKkgcgGuofaVjuw==
 
 contentful-management@^12.1.0, contentful-management@^12.2.0:
-  version "12.21.1"
-  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.1.tgz#d84e661aa87ccf1bda7c7ac1e619922fb73d0408"
-  integrity sha512-iDgKe5JU4DlscgoRub9Y/IG3q4YMungMohOd/jIFDSc1w3tt9+dXFcBaaeRzHtBTlIbvvb09ZVx3X+zjFZ+IMw==
+  version "12.21.3"
+  resolved "https://registry.yarnpkg.com/contentful-management/-/contentful-management-12.21.3.tgz#6f57e58e9139009171a731655f4999d426186462"
+  integrity sha512-2QaTgomGO79C+Ud0ShDrgkZNSRay8SIuIKtfm4CH/MQ19SFZb+AFn4ybblIOs2cJr5Q71lNusjFCqBinJEKLqg==
   dependencies:
     "@contentful/rich-text-types" "^17.0.0"
     axios "^1.15.0"
