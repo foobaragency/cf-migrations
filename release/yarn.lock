@@ -49,10 +49,10 @@
   resolved "https://registry.yarnpkg.com/@colors/colors/-/colors-1.5.0.tgz#bb504579c1cae923e6576a4f5da43d25f97bdbd9"
   integrity sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==
 
-"@conventional-changelog/template@^1.4.0", "@conventional-changelog/template@^1.4.1":
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/@conventional-changelog/template/-/template-1.4.1.tgz#cfb4cc394ef7adc60d221fe9547fcad2466b866f"
-  integrity sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ==
+"@conventional-changelog/template@^1.4.0", "@conventional-changelog/template@^1.4.1", "@conventional-changelog/template@^1.4.2":
+  version "1.4.2"
+  resolved "https://registry.yarnpkg.com/@conventional-changelog/template/-/template-1.4.2.tgz#81013b9c6c79c7ff9ef377fb2358f4417ecfe7b9"
+  integrity sha512-yi7WlxTPq/SzXDCAKAo5IaaacwUh7qiWyosGKbnBrSUIs3gh/ygQ4kV1AQ7OoVDQBF9qmwGxpfvyEosws9abKQ==
 
 "@gar/promise-retry@^1.0.0", "@gar/promise-retry@^1.0.2", "@gar/promise-retry@^1.0.3":
   version "1.0.3"
@@ -1151,12 +1151,12 @@ conventional-changelog-angular@^9.0.0:
   dependencies:
     "@conventional-changelog/template" "^1.4.1"
 
-conventional-changelog-conventionalcommits@^10.0.0:
-  version "10.4.1"
-  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.1.tgz#7f53704de03014b113fb67d6fe82d5221dfeb703"
-  integrity sha512-jS1LRFSbRoAr6JbhhRy1JYfNNUj5LM3+v49hRE03CgccsiYqgdVj/RTmrw4J1rylrqijHwdOlJWiJa61JHOgHg==
+conventional-changelog-conventionalcommits@^10.0.0, conventional-changelog-conventionalcommits@^10.4.3:
+  version "10.4.3"
+  resolved "https://registry.yarnpkg.com/conventional-changelog-conventionalcommits/-/conventional-changelog-conventionalcommits-10.4.3.tgz#8fca0b929d8923ae4386b33258180434203521b0"
+  integrity sha512-QdZaVUsgAa2TGNmpiUi+oIcqW/jL4q2N4hoG9z6qoTk7LRY7/+PLBeDEqkdVtXTan1LRF7utdp3tOONOkmb+6w==
   dependencies:
-    "@conventional-changelog/template" "^1.4.0"
+    "@conventional-changelog/template" "^1.4.2"
 
 conventional-changelog-writer@^9.0.0:
   version "9.3.0"
