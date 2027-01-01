@@ -2250,9 +2250,9 @@ eslint-import-resolver-typescript@^4.4.4:
     unrs-resolver "^1.13.0"
 
 eslint-plugin-import-x@^4.17.1:
-  version "4.20.4"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-import-x/-/eslint-plugin-import-x-4.20.4.tgz#cb517f4bb0405fccba4c215ecfd1af899bb2c7c4"
-  integrity sha512-yQKYwPDIe4S/F59sqE2x3nsQVEbOC3WcSH1rVnkgWs0M8cIRyBIbW9VgOwu2LtrXAvFZ7F3Cdk34gZYdkvN5DQ==
+  version "4.20.5"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-import-x/-/eslint-plugin-import-x-4.20.5.tgz#fc233cc34630876b14c997659c8ffdfc213899a8"
+  integrity sha512-XdXiy7Lxh+K5wy4rWIIrZ+sGWI/fdwxCmc2qg67MiHCd+J3lRWZX/UuZBCHHCN1+lvqInMmmhCYobmWl+4hqtw==
   dependencies:
     cjs-module-lexer "^2.2.1"
     comment-parser "^1.4.1"
@@ -4282,9 +4282,9 @@ type-fest@^4.41.0:
   integrity sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==
 
 typedoc-plugin-markdown@^4.0.1:
-  version "4.14.1"
-  resolved "https://registry.yarnpkg.com/typedoc-plugin-markdown/-/typedoc-plugin-markdown-4.14.1.tgz#11df46473dc4c2e02609e1c16b99dbdbeb3fefb0"
-  integrity sha512-24XX0oqyBsjBIBNoSH4wbgQkouci/CmgmO1ZBSaVkrcflqXFL2PQ5zFOpkz+Ewow5xQ3q2You+wrcmilNepRKg==
+  version "4.14.2"
+  resolved "https://registry.yarnpkg.com/typedoc-plugin-markdown/-/typedoc-plugin-markdown-4.14.2.tgz#dbbeb0f611c04cf7c09ce94c64d804f33313ac93"
+  integrity sha512-noG7LyB7a9pv88DaGINvEg74wrc2SEMKntANgt8eI5siykGn+68YR5kb42Xflfd7eojNTTu6idPmPPdhV2IoIw==
 
 typedoc@^0.28.18:
   version "0.28.20"
